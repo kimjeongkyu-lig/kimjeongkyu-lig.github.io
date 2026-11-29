@@ -5,11 +5,11 @@ const $$ = (s) => [...document.querySelectorAll(s)];
 const I18N = {
   ko: {
     title: '김정규 | 포트폴리오',
-    'nav.home': '홈', 'nav.projects': '프로젝트', 'nav.skills': '기술', 'nav.about': '소개', 'nav.cv': '이력서', 'nav.contact': '연락',
+    'nav.home': '홈', 'nav.projects': '프로젝트', 'nav.skills': '기술', 'nav.about': '소개', 'nav.cv': '경력기술서', 'nav.contact': '연락',
     cord: '줄을\n당기세요!',
     'hero.chip': 'AI ENGINEERING | SOLUTION ENGINEERING', 'hero.name': '김정규', 'hero.title': '현장의 요구사항을 구현하는 엔지니어',
     'hero.lead': 'Python, LangGraph, LiteLLM을 활용해 AI Agent와 AI Gateway를 개발하고 있습니다. AWS 기반 서비스 설계와 데이터 파이프라인 자동화, 국내외 시스템 구축 및 운영 경험을 보유하고 있습니다.',
-    'hero.stack': '기술 스택', 'hero.know': '나를 알아보기 ↘', 'hero.cv': '이력서 다운로드 ↗', 'hero.pf': '포트폴리오 다운로드 ↗', 'loc.label': '위치', 'loc.city': '서울, 대한민국', 'loc.based': '서울에 거주하고 있습니다',
+    'hero.stack': '기술 스택', 'hero.know': '나를 알아보기 ↘', 'hero.cv': '경력기술서 다운로드 ↗', 'hero.pf': '포트폴리오 다운로드 ↗', 'loc.label': '위치', 'loc.city': '서울, 대한민국', 'loc.based': '서울에 거주하고 있습니다',
     'hero.hlTitle': '5년의 경력', 'hero.hlText': '데이터 파이프라인 개발과 시스템 구축 및 운영을 거쳐, AI Agent와 기업용 AI 솔루션 개발까지 수행했습니다',
     'hero.focus': 'AI·데이터 플랫폼 개발자', 'hero.focusSub': '바이오 × AI 엔지니어링', 'hero.role': 'AI, Data Platform Engineering',
     'proj.chip': '대표 작업', 'proj.title': '만들어 온 것들', 'proj.details': '프로젝트 상세', 'proj.deck': '발표자료 상세', 'proj.demo': '데모',
@@ -39,7 +39,7 @@ const I18N = {
   },
   en: {
     title: 'Kim Jeongkyu | Portfolio',
-    'nav.home': 'Home', 'nav.projects': 'Projects', 'nav.skills': 'Skills', 'nav.about': 'About Me', 'nav.cv': 'Resume', 'nav.contact': 'Contact',
+    'nav.home': 'Home', 'nav.projects': 'Projects', 'nav.skills': 'Skills', 'nav.about': 'About Me', 'nav.cv': 'Career Description', 'nav.contact': 'Contact',
     cord: 'Pull the\ncord!',
     'hero.chip': 'AI ENGINEERING | SOLUTION ENGINEERING', 'hero.name': 'Kim Jeongkyu', 'hero.title': 'An engineer who implements on-site requirements',
     'hero.lead': 'I develop AI agents and an AI gateway using Python, LangGraph and LiteLLM. I have experience in AWS-based service design, data-pipeline automation, and building and operating systems at home and abroad.',
